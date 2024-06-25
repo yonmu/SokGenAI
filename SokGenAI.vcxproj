@@ -127,13 +127,13 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="SecOC.cpp" />
-    <ClCompile Include="SokFvm.cpp" />
-    <ClCompile Include="SokGenAI_Demo.cpp" />
+    <ClCompile Include="code\source\SecOC.cpp" />
+    <ClCompile Include="code\source\SokFvm.cpp" />
+    <ClCompile Include="code\demo\SokGenAI_Demo.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="SecOC.hpp" />
-    <ClInclude Include="SokFvm.hpp" />
+    <ClInclude Include="code\include\SecOC.hpp" />
+    <ClInclude Include="code\include\SokFvm.hpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

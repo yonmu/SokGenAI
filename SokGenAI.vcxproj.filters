@@ -15,21 +15,21 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="SokGenAI_Demo.cpp">
+    <ClCompile Include="code\demo\SokGenAI_Demo.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="SecOC.cpp">
+    <ClCompile Include="code\source\SecOC.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="SokFvm.cpp">
+    <ClCompile Include="code\source\SokFvm.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="SecOC.hpp">
+    <ClInclude Include="code\include\SecOC.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="SokFvm.hpp">
+    <ClInclude Include="code\include\SokFvm.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
